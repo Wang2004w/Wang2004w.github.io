@@ -16,12 +16,12 @@ body section.hbb-section{background:var(--paper)!important;padding-block:clamp(2
 body section.hbb-section:nth-of-type(even){background:var(--panel)!important}
 body section.hbb-section:first-of-type{background:linear-gradient(115deg,#149f9e12,transparent 60%),var(--paper)!important}
 body section.hbb-section .text-3xl:after{content:'';display:block;width:46px;height:3px;margin:16px auto;background:#18ada3}
-body article:has([id^='card-title-']){background:var(--panel)!important;border:1px solid var(--line)!important;border-top:3px solid #149c99!important;border-radius:10px!important;box-shadow:0 5px 16px #0c375209!important}
-article:has([id^='card-title-']):has(a:is([href*='/news/'],[href*='/contact/'])) > :first-child:not(:has([id^='card-title-'])) ,article:has([id^='card-title-']):has(a:is([href*='/news/'],[href*='/contact/'])) [class*='aspect-']:not(:has([id^='card-title-'])){display:none!important}
-body article [id^='card-title-'] a{color:var(--ink)!important}
-body article [id^='card-title-'] a:hover{color:var(--sea)!important}
+body [role="article"]:has([id^='card-title-']){background:var(--panel)!important;border:1px solid var(--line)!important;border-top:3px solid #149c99!important;border-radius:10px!important;box-shadow:0 5px 16px #0c375209!important}
+[role="article"]:has(a:is([href*="/news/"],[href*="/contact/"])) > [class*="aspect-"]{display:none!important}
+body [role="article"] [id^='card-title-'] a{color:var(--ink)!important}
+body [role="article"] [id^='card-title-'] a:hover{color:var(--sea)!important}
 body footer{border-top:1px solid var(--line);background:var(--paper);padding-block:2rem}
 
 body .hbb-section a[href$='.pdf'][class*='gradient'],body a[class*='from-primary-']{background:#006e72!important;color:white!important}
 body [class*='bg-primary-100']{background:#d8eeed!important;color:#07565b!important}
-body section:first-of-type h1{font-size:clamp(2rem,3vw,2.6rem)!important;line-height:1.3}
+body section:first-of-type :is(h1,.text-5xl,.text-6xl){font-size:clamp(2rem,3vw,2.6rem)!important;line-height:1.3}
