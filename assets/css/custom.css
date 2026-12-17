@@ -25,3 +25,10 @@ body footer{border-top:1px solid var(--line);background:var(--paper);padding-blo
 body .hbb-section a[href$='.pdf'][class*='gradient'],body a[class*='from-primary-']{background:#006e72!important;color:white!important}
 body [class*='bg-primary-100']{background:#d8eeed!important;color:#07565b!important}
 body section:first-of-type :is(h1,.text-5xl,.text-6xl){font-size:clamp(2rem,3vw,2.6rem)!important;line-height:1.3}
+
+/* Education badges */
+body section.hbb-section :is(div,span).rounded-full:has(> svg):is([class*="from-"],[class*="bg-primary-5"],[class*="bg-primary-6"],.shadow-md,.shadow-lg){background:linear-gradient(135deg,#103451,#007c79)!important;color:#fff!important;box-shadow:0 3px 8px #10345124!important}
+/* News and recruitment panels */
+body section.hbb-section:has([role="article"] a:is([href*="/news/"],[href*="/contact/"])){background:var(--paper)!important}
+body [role="article"]:has(a:is([href*="/news/"],[href*="/contact/"])) > :first-child:not(:has(h3)){display:none!important}
+body [role="article"]:has(a:is([href*="/news/"],[href*="/contact/"])) :is(a:not(h3 a),[class*="text-blue-"],[class*="text-indigo-"]){color:var(--sea)!important}
