@@ -1,0 +1,25 @@
+<style>
+:root{--ink:#103451;--sea:#006e72;--paper:#f3f8fa;--panel:#fff;--line:#d4e4eb;--copy:#28465a}
+html.dark{--ink:#e4f5ff;--sea:#65e0cc;--paper:#091c2b;--panel:#102c40;--line:#285064;--copy:#c6dfe9}
+body,body .page-body{background:var(--paper)!important;color:var(--copy);font-family:Inter,system-ui,'PingFang SC','Microsoft YaHei',sans-serif}
+#site-header,#site-header nav,#site-header #nav-menu{background:#092942!important;color:white!important}
+#site-header{border-bottom:3px solid #26b8ad;box-shadow:0 3px 14px #09294215}
+#site-header :is(a,button,label){color:#f0faff!important}
+#site-header #nav-menu a:is(:hover,.active,[aria-current=page]){color:#64ead2!important}
+#site-header nav a[title="Wang lab"],#site-header .navbar-brand{font-size:0!important;display:inline-flex;align-items:center;gap:10px}
+#site-header nav a[title="Wang lab"]::before,#site-header .navbar-brand::before{content:'';width:48px;height:32px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2256%22%20height%3D%2232%22%20viewBox%3D%220%200%2056%2032%22%3E%3Cpath%20stroke%3D%22%2387cbd3%22%20d%3D%22M7%209v14M13%205v22M19%207v18M37%207v18M43%205v22M49%209v14%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%222.6%22%3E%3Cpath%20stroke%3D%22%2348e1c5%22%20d%3D%22M0%2016Q14%20-6%2028%2016T56%2016%22%2F%3E%3Cpath%20stroke%3D%22%2392caff%22%20d%3D%22M0%2016Q14%2038%2028%2016T56%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/contain no-repeat}
+#site-header nav a[title="Wang lab"]::after,#site-header .navbar-brand::after{content:'Wang Lab';font:700 21px system-ui;letter-spacing:.02em}
+body :is(h1,h2,h3,h4,.section-heading,.text-3xl,.text-4xl,.text-5xl){color:var(--ink)!important}
+body :is(.prose p,.prose li,article p){color:var(--copy);line-height:1.9}
+body :is(.prose a,.nav-link:hover,[class*='text-primary-'],article a:not([class*='bg-'])){color:var(--sea)!important}
+body :is(a,button)[class*='bg-primary-']{background:var(--sea)!important;color:var(--panel)!important}
+body section.hbb-section{background:var(--paper)!important;padding-block:clamp(2.5rem,5vw,5rem)!important}
+body section.hbb-section:nth-of-type(even){background:var(--panel)!important}
+body section.hbb-section:first-of-type{background:linear-gradient(115deg,#149f9e12,transparent 60%),var(--paper)!important}
+body section.hbb-section .text-3xl:after{content:'';display:block;width:46px;height:3px;margin:16px auto;background:#18ada3}
+body article:has([id^='card-title-']){background:var(--panel)!important;border:1px solid var(--line)!important;border-top:3px solid #149c99!important;border-radius:10px!important;box-shadow:0 5px 16px #0c375209!important}
+article:has([id^='card-title-']):has(a:is([href*='/news/'],[href*='/contact/'])) > :first-child:not(:has([id^='card-title-'])) ,article:has([id^='card-title-']):has(a:is([href*='/news/'],[href*='/contact/'])) [class*='aspect-']:not(:has([id^='card-title-'])){display:none!important}
+body article [id^='card-title-'] a{color:var(--ink)!important}
+body article [id^='card-title-'] a:hover{color:var(--sea)!important}
+body footer{border-top:1px solid var(--line);background:var(--paper);padding-block:2rem}
+</style>
