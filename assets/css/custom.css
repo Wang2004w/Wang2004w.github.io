@@ -32,3 +32,9 @@ body section.hbb-section :is(div,span).rounded-full:has(> svg):is([class*="from-
 body section.hbb-section:has([role="article"] a:is([href*="/news/"],[href*="/contact/"])){background:var(--paper)!important}
 body [role="article"]:has(a:is([href*="/news/"],[href*="/contact/"])) > :first-child:not(:has(h3)){display:none!important}
 body [role="article"]:has(a:is([href*="/news/"],[href*="/contact/"])) :is(a:not(h3 a),[class*="text-blue-"],[class*="text-indigo-"]){color:var(--sea)!important}
+
+/* Shared typography for biographies, articles, research and publication lists */
+:root { --lab-font: Inter,system-ui,'PingFang SC','Microsoft YaHei',sans-serif; --lab-size:clamp(1rem, .93rem + .35vw, 1.25rem); }
+body :is(.page-body,main,article,section.hbb-section,.prose,[role='article'],h1,h2,h3,h4,.pub-list-item,.citation) {font-family:var(--lab-font)!important}
+body :is(.prose,.prose p,.prose li,article p,section.hbb-section p,[role='article'] p,.pub-list-item,.citation,.view-citation,.pub-list-item .article-metadata,.hbb-section .text-base:not(a,button)) {font-family:var(--lab-font)!important;font-size:var(--lab-size)!important;line-height:1.9!important}
+body :is(.prose p,.prose li,.pub-list-item,.citation,.view-citation) :is(a,span,strong,em):not(.btn,[role='button']){font-family:inherit;font-size:inherit}
